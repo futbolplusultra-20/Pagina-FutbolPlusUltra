@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/gCKxm6y2SKw/hqdefault.jpg"
   },
   {
+    "id": "ig-18145886938612959",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡OFERTA POR ISAAC ROMERO! 🇪🇸⬜🟥",
+    "date": "2026-11-28",
+    "ts": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgSUQwJOJhM/",
+    "image": "assets/auto/18145886938612959.jpg"
+  },
+  {
     "id": "ig-18080489753459258",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-11-26",
     "url": "https://www.instagram.com/p/DgNqsdyOUOm/",
     "image": "assets/auto/17914131714595070.jpg"
-  },
-  {
-    "id": "ig-18110752295346936",
-    "type": "video",
-    "source": "instagram",
-    "category": "Reel",
-    "title": "⚽️ ¡Mensaje inesperado que ha decepcionado a muchos culés! 💔 ",
-    "date": "2026-11-26",
-    "ts": "2026-11-26",
-    "url": "https://www.instagram.com/reel/DgNpMRsuZn0/",
-    "image": "assets/auto/18110752295346936.jpg"
   }
 ]
