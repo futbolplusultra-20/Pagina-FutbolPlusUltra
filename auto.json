@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/pjUC9TyfweM/hqdefault.jpg"
   },
   {
+    "id": "ig-18079622561777263",
+    "type": "video",
+    "source": "instagram",
+    "category": "Reel",
+    "title": "⚽️ ¡Confesión brutal de Joao Félix sobre su etapa en el Atlético de Madrid! 🤫 ",
+    "date": "2026-11-28",
+    "ts": "2026-11-28",
+    "url": "https://www.instagram.com/reel/DgStNNzuXlP/",
+    "image": "assets/auto/18079622561777263.jpg"
+  },
+  {
     "id": "ig-17931987054184494",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-11-27",
     "url": "https://www.instagram.com/p/DgP29hgusM4/",
     "image": "assets/auto/18123927346947194.jpg"
-  },
-  {
-    "id": "ig-18135905656823646",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡RASHFORD EN EL ESCAPARATE! 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔴",
-    "date": "2026-11-26",
-    "ts": "2026-11-26",
-    "url": "https://www.instagram.com/p/DgN4dNSOlCv/",
-    "image": "assets/auto/18135905656823646.jpg"
   }
 ]
