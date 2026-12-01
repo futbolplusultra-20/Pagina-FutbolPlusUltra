@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/cvlCbs3KYQE/hqdefault.jpg"
   },
   {
+    "id": "ig-18239751574324296",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡TENSIÓN CON FLICK! 🇩🇪🔵🔴",
+    "date": "2026-12-01",
+    "ts": "2026-12-01",
+    "url": "https://www.instagram.com/p/DgaLUeftEE8/",
+    "image": "assets/auto/18239751574324296.jpg"
+  },
+  {
     "id": "ig-18042007739893223",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-11-29",
     "url": "https://www.instagram.com/reel/DgValKmOONC/",
     "image": "assets/auto/17900168061654632.jpg"
-  },
-  {
-    "id": "ig-18653916001022116",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡MANUEL NEUER ANUNCIA SU RETIRADA! 🇩🇪🔴",
-    "date": "2026-11-29",
-    "ts": "2026-11-29",
-    "url": "https://www.instagram.com/p/DgVUlk1uKrJ/",
-    "image": "assets/auto/18653916001022116.jpg"
   }
 ]
