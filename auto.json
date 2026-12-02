@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/dBWqHOtG7K4/hqdefault.jpg"
   },
   {
+    "id": "ig-18157289194547894",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡VICTORIA CLAVE DEL BARÇA! 🇪🇸🔵🔴",
+    "date": "2026-12-02",
+    "ts": "2026-12-02",
+    "url": "https://www.instagram.com/p/Dgdo5hoq0ZL/",
+    "image": "assets/auto/18157289194547894.jpg"
+  },
+  {
     "id": "ig-18132063842303508",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-01",
     "url": "https://www.instagram.com/p/DgawyzVKpom/",
     "image": "assets/auto/18038616407665333.jpg"
-  },
-  {
-    "id": "ig-17935113585423686",
-    "type": "video",
-    "source": "instagram",
-    "category": "Reel",
-    "title": "⚽️ ¡Movimiento drástico y de máxima urgencia en Old Trafford! 🔥 ",
-    "date": "2026-12-01",
-    "ts": "2026-12-01",
-    "url": "https://www.instagram.com/reel/DgagErPt8TP/",
-    "image": "assets/auto/17935113585423686.jpg"
   }
 ]
