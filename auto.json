@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/dBWqHOtG7K4/hqdefault.jpg"
   },
   {
+    "id": "ig-18091593179297843",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡LESIÓN DE LAMINE YAMAL! 🇪🇸🔵🔴",
+    "date": "2026-12-03",
+    "ts": "2026-12-03",
+    "url": "https://www.instagram.com/p/Dgfa_T8qSml/",
+    "image": "assets/auto/18091593179297843.jpg"
+  },
+  {
     "id": "ig-18157289194547894",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-01",
     "url": "https://www.instagram.com/p/DgbF0HmAcsb/",
     "image": "assets/auto/18132111616973647.jpg"
-  },
-  {
-    "id": "ig-18038616407665333",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡GIRO RADICAL CON GONZALO GARCÍA! 🇪🇸⬛⬜",
-    "date": "2026-12-01",
-    "ts": "2026-12-01",
-    "url": "https://www.instagram.com/p/DgawyzVKpom/",
-    "image": "assets/auto/18038616407665333.jpg"
   }
 ]
