@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/i-VeLtZdkpE/hqdefault.jpg"
   },
   {
+    "id": "ig-17897640078620106",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡DONNARUMMA EN EL RADAR DEL MADRID! 🇮🇹⬜",
+    "date": "2026-12-05",
+    "ts": "2026-12-05",
+    "url": "https://www.instagram.com/p/DgkYmd2qRPV/",
+    "image": "assets/auto/17897640078620106.jpg"
+  },
+  {
     "id": "ig-18034590287729157",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-03",
     "url": "https://www.instagram.com/p/Dgfz8vFqIxS/",
     "image": "assets/auto/18113711978188893.jpg"
-  },
-  {
-    "id": "ig-18112471244348118",
-    "type": "video",
-    "source": "instagram",
-    "category": "Reel",
-    "title": "⚽️ ¡Máxima tensión interna en el Metropolitano! 🔥 ",
-    "date": "2026-12-03",
-    "ts": "2026-12-03",
-    "url": "https://www.instagram.com/reel/Dgfp1wcqA6S/",
-    "image": "assets/auto/18112471244348118.jpg"
   }
 ]
