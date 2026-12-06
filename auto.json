@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/CdxHc9j_vi4/hqdefault.jpg"
   },
   {
+    "id": "ig-18001450623022074",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡PUJA POR EL 'BUSQUETS BRASILEÑO'! 🇧🇷🔥",
+    "date": "2026-12-06",
+    "ts": "2026-12-06",
+    "url": "https://www.instagram.com/p/DgmxjCfqGCz/",
+    "image": "assets/auto/18001450623022074.jpg"
+  },
+  {
     "id": "ig-18082873886723712",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-04",
     "url": "https://www.instagram.com/p/DgidbMrqRxj/",
     "image": "assets/auto/18149416672612574.jpg"
-  },
-  {
-    "id": "ig-18115367069188486",
-    "type": "video",
-    "source": "instagram",
-    "category": "Reel",
-    "title": "⚽️ ¡Duras críticas que retumban con fuerza en Old Trafford! 🔥 ",
-    "date": "2026-12-04",
-    "ts": "2026-12-04",
-    "url": "https://www.instagram.com/reel/DgiLQN9qoTd/",
-    "image": "assets/auto/18115367069188486.jpg"
   }
 ]
