@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/H1DLZOE-ico/hqdefault.jpg"
   },
   {
+    "id": "ig-17899881855682755",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡PRECIO FIJADO POR VINÍCIUS! 🇧🇷⬜",
+    "date": "2026-12-06",
+    "ts": "2026-12-06",
+    "url": "https://www.instagram.com/p/DgnjE4tqFJT/",
+    "image": "assets/auto/17899881855682755.jpg"
+  },
+  {
     "id": "ig-18139325905672352",
     "type": "video",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-05",
     "url": "https://www.instagram.com/reel/Dgk-YvLKXW0/",
     "image": "assets/auto/18118248917143764.jpg"
-  },
-  {
-    "id": "ig-18122494385092138",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡FUTURO DE ARAÚJO, EN EL AIRE! 🇺🇾🔴",
-    "date": "2026-12-05",
-    "ts": "2026-12-05",
-    "url": "https://www.instagram.com/p/Dgko9A-KIuK/",
-    "image": "assets/auto/18122494385092138.jpg"
   }
 ]
