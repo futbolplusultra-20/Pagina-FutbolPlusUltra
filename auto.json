@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/fFqwsI3zKaU/hqdefault.jpg"
   },
   {
+    "id": "ig-18229956262337103",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡DEBATE CON BERNARDO SILVA! 🇵🇹⬜",
+    "date": "2026-12-07",
+    "ts": "2026-12-07",
+    "url": "https://www.instagram.com/p/DgqklUrKMTc/",
+    "image": "assets/auto/18229956262337103.jpg"
+  },
+  {
     "id": "ig-18120581863817104",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-06",
     "url": "https://www.instagram.com/reel/DgnaRb4qTQO/",
     "image": "assets/auto/18139325905672352.jpg"
-  },
-  {
-    "id": "ig-18134840803693157",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡RÉCORD HISTÓRICO DE INGRESOS! 🟥⬜",
-    "date": "2026-12-06",
-    "ts": "2026-12-06",
-    "url": "https://www.instagram.com/p/DgnP0uGKKM7/",
-    "image": "assets/auto/18134840803693157.jpg"
   }
 ]
