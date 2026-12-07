@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/H1DLZOE-ico/hqdefault.jpg"
   },
   {
+    "id": "ig-18137137747813652",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡GIRO CON VIKTOR GYÖKERES! 🇸🇪🟥⬜",
+    "date": "2026-12-07",
+    "ts": "2026-12-07",
+    "url": "https://www.instagram.com/p/Dgp7rgSqqnp/",
+    "image": "assets/auto/18137137747813652.jpg"
+  },
+  {
     "id": "ig-18185775661437966",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-06",
     "url": "https://www.instagram.com/p/DgmxjCfqGCz/",
     "image": "assets/auto/18001450623022074.jpg"
-  },
-  {
-    "id": "ig-18082873886723712",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡VALENTÍN BARCO EN LA ÓRBITA DE LA SERIE A! 🇦🇷🟦⬜",
-    "date": "2026-12-05",
-    "ts": "2026-12-05",
-    "url": "https://www.instagram.com/p/DglL4dxq7Sl/",
-    "image": "assets/auto/18082873886723712.jpg"
   }
 ]
