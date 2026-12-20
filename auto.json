@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/64_5TVmB0HY/hqdefault.jpg"
   },
   {
+    "id": "ig-18138502352508301",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡GRAVE LESIÓN DE MARIO GILA EN EL MILAN! 🔴⚫️",
+    "date": "2026-12-20",
+    "ts": "2026-12-20",
+    "url": "https://www.instagram.com/p/DhLuWzjtg07/",
+    "image": "assets/auto/18138502352508301.jpg"
+  },
+  {
     "id": "ig-18404127862166088",
     "type": "video",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-19",
     "url": "https://www.instagram.com/p/DhJKqBatDQ0/",
     "image": "assets/auto/17877454710640867.jpg"
-  },
-  {
-    "id": "ig-18117428609608805",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡LUIS GARCÍA PLAZA TRANSFORMA AL SEVILLA! ⚪️🔴",
-    "date": "2026-12-19",
-    "ts": "2026-12-19",
-    "url": "https://www.instagram.com/p/DhI7eEPP2DG/",
-    "image": "assets/auto/18117428609608805.jpg"
   }
 ]
