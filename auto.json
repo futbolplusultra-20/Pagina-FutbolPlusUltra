@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/6kcNgNDRQ8I/hqdefault.jpg"
   },
   {
+    "id": "ig-17871555330679042",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🚨 ¡SCHJELDERUP, EN LA LISTA DEL BARÇA! 🔵🔴🇳🇴",
+    "date": "2026-12-26",
+    "ts": "2026-12-26",
+    "url": "https://www.instagram.com/p/DhajldDOJZf/",
+    "image": "assets/auto/17871555330679042.jpg"
+  },
+  {
     "id": "ig-18464303929120703",
     "type": "post",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-24",
     "url": "https://www.instagram.com/reel/DhVy1aahZkL/",
     "image": "assets/auto/17970873423237086.jpg"
-  },
-  {
-    "id": "ig-18185048608447144",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡MALAS NOTICIAS PARA EL BARÇA POR VITOR ROQUE! 🔵🔴🇧🇷",
-    "date": "2026-12-24",
-    "ts": "2026-12-24",
-    "url": "https://www.instagram.com/p/DhVoO5oBwwe/",
-    "image": "assets/auto/18185048608447144.jpg"
   }
 ]
