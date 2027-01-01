@@ -88,6 +88,17 @@
     "thumb": "https://i.ytimg.com/vi/r8FnDriLkpY/hqdefault.jpg"
   },
   {
+    "id": "ig-17999108867855711",
+    "type": "post",
+    "source": "instagram",
+    "category": "Instagram",
+    "title": "🥂 ¡FELIZ AÑO NUEVO 2027! 🎆⚽️",
+    "date": "2026-12-31",
+    "ts": "2026-12-31",
+    "url": "https://www.instagram.com/p/DhoYSQ7twte/",
+    "image": "assets/auto/17999108867855711.jpg"
+  },
+  {
     "id": "ig-18100281551163056",
     "type": "video",
     "source": "instagram",
@@ -163,16 +174,5 @@
     "ts": "2026-12-30",
     "url": "https://www.instagram.com/p/DhlI15TtoUY/",
     "image": "assets/auto/18136422965486354.jpg"
-  },
-  {
-    "id": "ig-18149898958611148",
-    "type": "post",
-    "source": "instagram",
-    "category": "Instagram",
-    "title": "🚨 ¡EL MILAN INSISTE EN ENDRICK EN ENERO! 🔴⚫️🇧🇷",
-    "date": "2026-12-30",
-    "ts": "2026-12-30",
-    "url": "https://www.instagram.com/p/Dhkz2aAPEKn/",
-    "image": "assets/auto/18149898958611148.jpg"
   }
 ]
